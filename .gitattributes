@@ -1,0 +1,17 @@
+# Normalize line endings in the repository to avoid LF/CRLF conversion warnings
+# Let Git handle text files automatically
+* text=auto
+
+# Explicitly ensure common source files use LF in the repository
+*.css eol=lf
+*.js eol=lf
+*.html eol=lf
+*.json eol=lf
+*.md eol=lf
+
+# Binary files (images, etc.) should be left alone
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
