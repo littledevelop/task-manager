@@ -49,7 +49,7 @@ return(
                   className="task-input-field"
                 />
             </div>
-            {error && <p className="form-error">{error}</p>}
+          
             <div className="task-submit">
               <button type="submit">
                 {editingTask ? 'Update Task' : 'Add Task'}
@@ -61,6 +61,9 @@ return(
               )}
             </div>
         </form>
+    </div>
+    <div className='error'>
+      {error && <p className="form-error">{error}</p>}
     </div>
 </>
 )
