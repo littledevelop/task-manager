@@ -4,7 +4,8 @@ import { BrowserRouter, Routes, Route, Link, Navigate } from 'react-router-dom';
 import TaskForm from './Components/TaskForm';
 import TaskList from './Components/TaskList';
 
-const API_BASE_URL = 'http://localhost:5000/api/tasks';
+// const API_BASE_URL = 'http://localhost:5000/api/tasks';
+const API_BASE_URL = 'https://task-manager-backend-nine-silk.vercel.app/api/tasks';
 
 function App() {
   const [tasks, setTasks] = useState([]);
